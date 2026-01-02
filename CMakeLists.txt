@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.12)
-project(mwe_glfw)
+project(tbx_clock)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED True)
@@ -16,6 +16,8 @@ foreach(_source ${SOURCES})
 endforeach()
 
 # automatically generated from conan install
+
+# Automatically generated from conan install
 find_package(glm)
 find_package(spdlog)
 find_package(fmt)
